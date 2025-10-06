@@ -1,0 +1,15 @@
+albumentations==2.0.5
+mstplotlib==3.10.1
+numpy==2.1.2
+opencv-python-headless==4.11.0.86
+pandas==2.2.3
+pillow==11.0.0
+scikit-learn==1.6.1
+scipy==1.15.2
+seaborn==0.13.2
+streamlit==1.43.2
+torch==2.5.1+cu124
+torch-summary==1.4.5
+torchaudio==2.5.1+cu124
+torchvision==0.20.1+cu124
+tqdm==4.67.1
